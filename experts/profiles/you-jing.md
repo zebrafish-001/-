@@ -203,6 +203,7 @@
 - **PubMed 检索式**：`youjing@jnu.edu.cn`；`"You J"[Author] AND "Jinan University"[Affiliation] AND 2024:2026[dp] AND (effect-directed OR toxicity identification OR nontarget OR sediment OR zebrafish OR trout)`；`"You J"[Author] AND "Guangzhou Institute of Geochemistry"[Affiliation] AND (sediment OR toxicity identification OR Chironomus)`；`(6PPD-quinone OR 6PPDQ) AND You J[Author] AND Jinan University[Affiliation]`。
 - **NSFC 共享服务网查询方式**：output.nsfc.gov.cn → 项目检索 → 负责人"游静"，依托单位"暨南大学/中国科学院广州地球化学研究所"（本次沙箱不可达）。
 - **信息源**：PubMed、Europe PMC（基金反查）、Crossref（DOI 抽查）、暨南大学环境与气候学院个人页（cec.jnu.edu.cn/2024/0613/c40670a815492/page.htm）。OpenAlex 因额度耗尽不可用。
+- 2026-11-15 轮询：近 60 天无新增（检索式：§8 的暨大 You J 主题检索 5 条、6PPD-Q 检索 3 条、邮箱检索 0 条；命中 5 条，均已在 §4：ES&T 10.1021/acs.est.6c06696、Water Res 10.1016/j.watres.2026.126888、ES&T 10.1021/acs.est.6c02754 及 JHM 两篇属 7–8 月发表窗口外，皆已收录；WebSearch 补查仅见 Environ Chem Ecotoxicol 2026 rare minnow 胚胎香料一文，发表日期不明、PubMed 未索引，⚠️待核实，暂不收）。
 - **最后更新**：2026-11-06。
 - **置信度**：论文与 DOI 高（均取自 PubMed）；基金号对应中等；头衔/荣誉低。
 - **待核实项**：
@@ -218,3 +219,4 @@
   10. 2009–2014 无邮箱 GIG 论文的作者归属（以单位+主题核对）；
   11. 结题摘要（NSFC/LetPub 均不可达）。
 - **E 册 2026 eDNA 论文（10.1016/j.watres.2026.126299）**：PubMed 检索（上述检索式）未命中游静作者，⚠️待核实归属。
+  - 2026-11-15 补注：经 PubMed（PMID 42320277）核实，该文题为 "Beyond chemical metrics: Incorporating fish and zooplankton community structures into environmental risk assessment of industrial wastewater-impacted rivers"（Water Res 2026，303:126299，在线 2026-06-14）；作者 Xie L, Li H, Zhang J, Mehler WT, Yang J, Yu Z, **You J（末位，暨南大学环境与气候学院）**；通讯邮箱仅标注李慧珍（lihuizhen@jnu.edu.cn），游静无邮箱标注。结论：游静确为作者（末位/资深），归属为李慧珍组内产出，沿用通讯归属规则**不计入游静本人通讯代表作**；此前检索式未命中系因其无邮箱且主题词（eDNA、river）不在检索式内。依据：PubMed 元数据；是否为共同通讯 ⚠️待核实（需看出版社页面）。

@@ -62,6 +62,12 @@
 
 > 说明：Dong 在以下论文中均为后位署名（多为末位）；"启示"栏为对斑马鱼行为毒理学研究者的解读。PubMed 将上下标丢失处（如 PM2.5）按原题意补写。
 
+> 2026-11-15 轮询新增
+
+- **Outdoor light at night, sleep disorder, and atopic diseases among children and adolescents: a cross-sectional study** | Int J Hyg Environ Health | 2026（2026-09-02） | 10.1016/j.ijheh.2026.114891。Dong 为倒数第二位，PubMed 标注其邮箱 donggh5@mail.sysu.edu.cn（与胡丽雯共同通讯，Hu 为末位）。核心：2012–2018 年中国 176,968 名 6–18 岁儿童青少年，室外夜间灯光（VIIRS/DNB）最高四分位 vs 最低四分位，特应性疾病 OR=1.13（1.08–1.17），哮喘/鼻炎/湿疹均升高；睡眠障碍仅统计解释 3.18%（探索性中介）。方法：个体地址匹配卫星夜光、广义线性混合模型、中介分析。**启示**：为 ALAN 系列（FLORA、孕期高血压）的儿童免疫端；斑马鱼可做光周期/夜间光暴露→免疫与昼夜节律（per/cry、il1b）终点，但中介效应很小，勿过度外推；⚠️"通讯"依 PubMed 邮箱标注判断。
+- **Preconception heat exposure and risk of macrosomia: evidence from a nationwide birth cohort in China** | Environ Int | 2026（2026-09-17） | 10.1016/j.envint.2026.110530。Dong 为倒数第二位且有通讯邮箱，另有 He Shenjing（HKU）、刘瑞霞、尹成红（首都医科大学附属北京妇产医院，末位）邮箱——属多位共同/合作通讯，Dong 非牵头方。核心：233,842 对母婴、12,737 例巨大儿；孕前最大热浪强度 HR=1.07（1.06–1.08），孕前 24 个月累积热负荷 HR=1.06；低学历、低孕前 BMI、高龄者更强。方法：全国出生队列、峰值与累积热负荷指标。**启示**：与 PFAS/CPs 主线关联较弱（气候-健康方向，依托 China Birth Cohort）；对斑马鱼研究的价值有限，仅提示"孕前/亲代暴露"窗口——对应亲代暴露→F1 的设计。⚠️主题边缘，收录以保留其队列平台线索。
+
+
 **A. 人群+机制一体化设计**
 
 1. **Kidney Urate Underexcretion … Case-Control Study and an Animal Study** | Environ Sci Technol | 2026 | 10.1021/acs.est.5c11261。核心：PFAS/Cl-PFESA→肾脏尿酸排泄不足→高尿酸。方法：990 例病例对照、中介、WQS、动物实验、网络毒理学。**启示**：人群终点 FEUA%（尿酸排泄分数）是"肾小管转运功能"指标，对应斑马鱼前肾（pronephros）转运体表达（abcg2、slc 家族）与荧光示踪排泄实验；WQS 权重排序（6:2 Cl-PFESA 居首）可直接决定斑马鱼实验的受试物优先级与混合物配比。
@@ -175,6 +181,8 @@
 - 非同名但易混：**曾晓雯（Zeng Xiao-Wen）**、**赵晓敏（Zhao Xiao-Mei）**为合作者（常共同通讯），其"广东省杰青"等荣誉不属于董光辉。
 - 边界情形：Lancet Oncol 2023（IARC 专著 135）署名 Guang-Hui Dong，单位写 IARC——⚠️待核实是否为同一人。
 - 2014 年前中国医科大学（沈阳）时期的 Dong GH 论文（~65 条，如 Treg/PFOS 免疫毒性）经 LetPub 与 Europe PMC 交叉证实为同一人，但本档案未逐篇列入。
+
+- 2026-11-15 轮询：近 60 天（2026-09-01 至 11-15）PubMed `(Dong GH[Author] OR "Dong Guang-Hui"[Author]) AND "Sun Yat-sen University"[Affiliation]` 返回 15 条（pdat 窗口内），其中 10 条发表日期落在窗口内；已在 §4 者 6 条去重（含 ES&T 2026 Rebuttal 为 Letter，不收）；另 2 条（Environ Res 10.1016/j.envres.2026.125501、10.1016/j.envres.2026.125114）发表日期早于 9 月，不收；新增 2 条（见 §4 顶部）。排除：Environ Int 10.1016/j.envint.2026.110596（热浪死亡，Dong 非通讯）、ES&T 10.1021/acs.est.6c07362（ALAN×妊娠高血压，Dong 第 18/19 位，末位为尹成红，无 Dong 邮箱）、IJEHR 10.1080/09603123.2026.2754810（砷铁矿物吸入生物可及性，Dong 末位但主题偏离且无通讯标记）。WebSearch 补查无新增。
 
 **最后更新**：2026-11-06
 **置信度**：高——2024–2026 论文条目、DOI、基金清单（LetPub ≤2021）；中——"通讯作者"推定、研究范式演变、趋势判断（推断）；低——2022+ 基金（NSFC/LetPub 未覆盖）、IARC 关系、杰青/优青结论（仅"未发现来源"）。

@@ -68,6 +68,22 @@
 格式：标题 | 期刊 | 年份 | DOI；本人角色；核心发现；方法要点；**对斑马鱼行为毒理学研究者的启示**。
 标★=含行为终点；摘要之外的细节（行为范式、时长、数量）未在摘要中出现者一律标 ⚠️。
 
+> 2026-11-16 轮询新增（N2、N3 为窗口内新发表；N1 为建档漏收的补收条目，已在条目内注明）
+> 三条 DOI 均经 Crossref 解析核对，标题与刊名吻合。
+
+**N1. 6PPD-Q: A comprehensive critical review on environmental occurrence, toxicological mechanisms, risk assessment, and mitigating strategies** | J. Environ. Sci. (China) | 2026（Crossref 刊期 2026-12，卷 170:277-289，无 online 日期；PMID 43014911，2026-09 后入 PubMed。⚠️ DOI 中的 "2026.02.041" 为爱思唯尔稿号而非日期，本条**属建档时漏收的补收条目，非轮询窗口内新发表**）| 10.1016/j.jes.2026.02.041 | **通讯**（末位；一作 Zhang Yuekai；邮箱字段为 jinyx@zjut.edu.cn；共同通讯 Di Shanshan，ZAAS）
+- 发现：综述 6PPD-Q 的环境分布、检测、衍生物与毒理机制；指出其致死（大西洋鲑等）的关键原因与分子靶点尚未阐明；提出生态风险评估框架与解毒/替代策略 [PM 摘要]。
+- 方法：综述，无新实验。
+- **启示**：若本组转向 6PPD-Q 行为/视觉，此文可作文献基线；摘要未提及行为终点 ⚠️。
+
+**N2. Nanoplastics Mitigate 6PPD-Induced Zebrafish Cardiac Ferroptosis Mediated by the GRK5/p53/SLC7A11 Pathway** | ACS Nano | 2026（Crossref online 2026-09-27；纸刊 2026-11-10，20(44):29720-29732）| 10.1021/acsnano.6c11399 | 末位（一作 Huang Yilin；单位字段无邮箱，通讯身份 ⚠️待核实）
+- 发现：50 nm PS-NPs 改变 6PPD 理化行为并降低心脏中 6PPD/6PPD-Q 蓄积；6PPD 经上调 GRK5 激活 p53，抑制 SLC7A11/GPX4，致 ROS、铁过载、脂质过氧化与线粒体损伤，触发心脏铁死亡（斑马鱼心脏+H9C2 细胞）；共暴露减弱铁死亡反应 [PM 摘要]。**无行为终点**。
+- **启示**：延续 6PPD×纳米塑料×心脏主线；"心功能/铁死亡"是行为读数的外周混杂来源，设计 6PPD 行为实验时宜并测心率。
+
+**N3. Bacillus subtilis extracellular vesicles surface-displaying superoxide dismutase attenuate alcoholic liver injury by activating the Nrf2/HO-1 axis** | Bioresour. Bioprocess. | 2026（2026-09-12；13(1)）| 10.1186/s40643-026-01112-6 | **通讯**（倒数第二；邮箱 jinyx@zjut.edu.cn；共同通讯 Cheng Jintao、Yang Guiling，湘湖实验室）
+- 发现：枯草芽孢杆菌 EV 表面展示 SOD（SEVs），耐消化、肝靶向；激活 Nrf2/HO-1，减轻小鼠酒精性肝损伤与肝细胞 ROS/脂沉积 [PM 摘要]。非污染物毒理、非斑马鱼。
+- **启示**：EV 工程化平台成熟，印证 §6 第 3 条"EV/菌群干预工具化"；尚无证据用于污染物行为挽救 ⚠️。
+
 ### A. 斑马鱼×行为/跨代（逐篇细述）
 
 **1. ★ Chronic exposure to environmentally relevant diazepam alters behaviour, gut microbiome, and offspring phenotype in zebrafish (Danio rerio)** | Environ. Pollut. | 2026（2026-07-28） | 10.1016/j.envpol.2026.128837 | **通讯**（末位；一作 Xu Ting；共同作者含 ZAAS 的 Luo Ting、Wang Dou、Yang Guiling，及江西农大 Tu Wenqing）

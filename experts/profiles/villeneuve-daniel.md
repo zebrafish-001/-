@@ -9,6 +9,7 @@
 - **邮箱**：villeneuve.dan@epa.gov（2014 论文通讯信息核实）。
 - **方向标签**：AOP 框架与 AOP-Wiki；生态高通量转录组学与 tPOD；黑头呆鱼（fathead minnow）内分泌/生殖毒理；NAM 驱动的生态危害筛查与优先级排序；五大湖污染物优先排序。
 - **关联**：长期与 Gerald T. Ankley 同团队（见 PLAN 备注"⚭Ankley"，应理解为同源合作关系，非其他含义）。
+- 2026-11-16 轮询备注：2026-09 发表的 Environ Toxicol Chem 论文（10.1093/etojnl/vgag244，已在 §4 第 2 条）中，Villeneuve 本人署名单位已为 "US EPA, Office of Chemical Safety and Pollution Prevention (OCSPP), Office of Mission Critical Operations, Risk Assessment Support Division, Duluth, MN"，与 §1 所列 CCTE/GLTED 不同，印证 2025 年 EPA 重组后归属变化（共同作者 Flynn、Cavallin 同此署名）；§1 待核实项(1)现可部分确认，但官方头衔/所属实验室名仍 ⚠️待核实。
 
 ## 2. 学术思想蒸馏
 ### 2.1 核心主张
@@ -140,3 +141,4 @@
 - **最后更新**：2026-11-06。
 - **置信度**：论文标题/期刊/年份/DOI 高；作者位次仅部分核实（见各条）；基金/任职类中低。
 - **⚠️待核实项（共 12 项）**：(1) 现单位归属（CCTE/OCSPP）；(2) 2026 AI 路线图发表日期（5 月 vs 7 月）；(3) 路线图中 Villeneuve 为第 4 作者而非牵头；(4) AOP 334 论文中其位次；(5) 6PPD Cell Painting 文位次；(6) 斑马鱼 PFAS tPOD 文是否含行为终点；(7) 藻种名；(8) "EcoTox HTTr" 官方名称；(9) CSS 计划任职；(10) OECD 任职（EAGMST 等）；(11) BioProject 编号；(12) 2016–2020 行为相关 25 条未核实。DOI 解析抽查未做（本环境无直接解析工具），建议后续抽查 10.1021/acs.est.6c05148、10.1021/acs.est.5c02446。
+- 2026-11-16 轮询：近 60 天无新增（PubMed `Villeneuve DL[Author]` 2026/09/01–2026/11/16，pdat 与 edat 均仅命中 1 条 PMID 42707005，即 §4 第 2 条 Chironomus PFAS tPOD 论文，按 DOI 去重排除；扩展式 `Villeneuve D[Author] AND (Duluth OR EPA)` 同样仅此 1 条；WebSearch 仅见 2026-09 ICCVAM forum 幻灯片与 SOT 2026 会议报告，属会议材料不收，且提及一篇 Flynn et al. 'in review' 论文，未发表 ⚠️待核实；无行为/斑马鱼新文）

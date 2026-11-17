@@ -32,6 +32,8 @@
   - Synergistic effects of carbamazepine and antibiotic-resistant bacteria co-exposure on zebrafish gut microbiota, resistome, and host health | J Hazard Mater | 2026 | [10.1016/j.jhazmat.2026.143423](https://doi.org/10.1016/j.jhazmat.2026.143423)
   - Early Vascular Developmental Toxicity … of 1-Bromo-3,6-dichlorocarbazole in Zebrafish Larvae | Biology (Basel) | 2025 | [10.3390/biology14060659](https://doi.org/10.3390/biology14060659)
 - **建议层级**：核心层候选（资深学科带头人，斑马鱼多终点毒理平台成熟）
+- 更新：2026-11-17 — Environ Sci Technol 2026 末位署名（Tongji 单位），2,6-二氯苯醌消毒副产物经网络毒理学+小鼠/斑马鱼揭示神经炎症与单胺信号紊乱（[10.1021/acs.est.6c11071](https://doi.org/10.1021/acs.est.6c11071)）
+- 更新：2026-11-17 — J Hazard Mater 2026 末位署名（通讯未标注，⚠️待核实），苯并噻唑类对斑马鱼幼鱼视觉毒性的结构依赖机制（[10.1016/j.jhazmat.2026.143464](https://doi.org/10.1016/j.jhazmat.2026.143464)）
 
 ### 4. 郭良宏（Guo Liang-Hong）— 中国科学院大学杭州高等研究院环境学院（兼中国计量大学）
 - **方向标签**：核受体（AR/TR）介导的分子毒理；PFAS 内分泌干扰；体内-体外-计算整合评估；脂质组学
@@ -40,6 +42,7 @@
   - Medium-chain perfluoroalkyl carboxylic acids exert male reproductive toxicity … by antagonizing androgen receptor mediated pathways | J Hazard Mater | 2025 | [10.1016/j.jhazmat.2025.139488](https://doi.org/10.1016/j.jhazmat.2025.139488)
   - Advancing environmental toxicology with lipidomics: from toxicity evaluation to mechanistic understanding | Ecotoxicology | 2026 | [10.1007/s10646-026-03060-5](https://doi.org/10.1007/s10646-026-03060-5)
 - **建议层级**：核心层候选（受体机制与 in vitro-in vivo 外推的资深专家，可为专家组提供 MIE 层面意见）
+- 更新：2026-11-17 — Chem Res Toxicol 2026 末位署名，BPA/DBP/PFOA 三元混合物经 ERα 激活产生加和雌激素效应（[10.1021/acs.chemrestox.6c00390](https://doi.org/10.1021/acs.chemrestox.6c00390)）；署名单位为 UCAS 杭州高等研究院 + 中国计量大学，与简卡一致
 
 ### 5. 秦占芬（Qin Zhan-Fen）— 中国科学院生态环境研究中心
 - **方向标签**：内分泌干扰物（HPG/甲状腺轴）；两栖类（Xenopus）与哺乳类模型；生殖发育毒性与筛选评估
@@ -57,6 +60,7 @@
   - Pollutant-Diet Interactions Drive Distinct Mechanisms of Tetrabromobisphenol A-Induced Hepatic Insulin Resistance in Zebrafish | Environ Sci Technol | 2026 | [10.1021/acs.est.5c15793](https://doi.org/10.1021/acs.est.5c15793)
   - Impact of BTBPE on Liver Metabolism and Intestinal Health in Zebrafish: Role of the Liver X Receptor | Environ Sci Technol | 2025 | [10.1021/acs.est.5c00681](https://doi.org/10.1021/acs.est.5c00681)
 - **建议层级**：扩展层（高产且方向精准，但独立通讯证据弱于前四位；与周炳升同源关联）
+- 2026-11-17 抽查备注（非合格新文，仅记单位线索）：Environ Sci Technol 2026 杨丽华为第二作者、周炳升末位，父本孕前钙三醇干预挽救 DBDPE 跨代发育毒性（[10.1021/acs.est.6c09071](https://doi.org/10.1021/acs.est.6c09071)）；该文署名单位除水生所外另列华中农业大学资源与环境学院（⚠️待核实是否兼职/调动，WebSearch 未能证实）
 
 ### 7. 陈江菲（Chen Jiangfei）— 温州医科大学公共卫生学院（黄长江团队）
 - **方向标签**：纳米/微塑料鱼类毒性；斑马鱼视觉神经行为；生殖毒性与脂代谢
@@ -126,3 +130,6 @@
 3. **从急性胚胎终点转向环境相关浓度的慢性、代际与真实种群后果**：刘春生团队把慢性低剂量毒死蜱与野生鱼端粒缩短、寿命截断直接挂钩（Science 2026, [10.1126/science.ady4727](https://doi.org/10.1126/science.ady4727)），并以 miR-184/foxO1 系列揭示父本/母本暴露的代际机制（ES&T 2025/2026）；陈连国的 5 个月慢性+隔代传递设计同样指向"全生命周期+子代"评估范式。专家组意见库宜优先储备兼具慢性暴露设计与机制工具的学者。
 
 > 证据纪律说明：以上全部代表作与计数（如 Villeneuve 46 篇、杨丽华 26 篇、尹大强 17 篇等）均来自本次 PubMed 实际检索结果；未能以公开检索核实的人才称号一律未写入。黄长江（温州医大）经核实近期以团队资深成员身份署名、通讯角色已由陈江菲承担，故调整提名对象并在卡片中注明。
+
+- 2026-11-17 扩展层抽查（第 1 批，A 册）：本批 A 册仅 8 位扩展层专家尚未建深档案（陈联国、刘春生、Tal、Villeneuve 已有档案跳过），实查 8 人：秦占芬、陈江菲、王强伟、Volz、Scholz 近 90 天无合格新文/无单位变动；检索式与命中数见下：秦占芬 `Qin Zhan-Fen[Author] AND Research Center for Eco-Environmental Sciences`（edat 窗口 1 条，为 J Environ Sci 2026-03 综述，出版日在窗口外，排除）；陈江菲 `Chen Jiangfei[Author] AND (Wenzhou Medical University OR zebrafish)` 0；王强伟 `Wang Qiangwei[Author] AND Zhejiang University AND (toxicity OR zebrafish OR Xenopus)` 0；Volz `Volz DC[Author] AND (zebrafish OR Riverside)` 0；Scholz `Scholz S[Author] AND (zebrafish OR UFZ OR Helmholtz)` 0（Scholz S 为常见缩写，0 命中亦未排除遗漏，⚠️）。尹大强 6 条命中→2 条更新、郭良宏 1、杨丽华 1（均已写入各自条目）。窗口 2026-08-19 至 2026-11-17，按 PubMed 录入日（edat）。
+  本批 4 条新增 DOI（est.6c11071、jhazmat.2026.143464、chemrestox.6c00390、est.6c09071）均经 Crossref 解析核对，标题、刊名与发表日期吻合且落在窗口内。
